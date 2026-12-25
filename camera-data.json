@@ -1,8 +1,8 @@
 {
   "file": "cameras-v1.deflate",
-  "bytes": 2291593,
-  "sha256": "139ec16fbccc495ece70f8d4063b870f1b5e6fc6c6c37fbdeb277a74fc287fd6",
-  "cameras": 153892,
-  "alpr": 151229,
-  "published": "51608594577"
+  "bytes": 2293267,
+  "sha256": "d08635d8573651452910e6aa03009d32d16d5c2d28f9cde8213f3b6e26b7808e",
+  "cameras": 154020,
+  "alpr": 151357,
+  "published": "51802048764"
 }
